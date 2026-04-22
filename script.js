@@ -1,7 +1,10 @@
-let altura = Number(prompt("Digite a sua altura em metros"));
- if(altura> 1.40){
+let senha = prompt("Digite uma senha");
+let senhaparaconfirmar = prompt("confirme a senha para confirmar");
+ if(senha=senhaparaconfirmar){
+    alert("Acesso permitido");
 
-    alert ("Altura permitida");
  } else{
-    alert("Altura insuficiente");
+
+    alert("Senha incorreta");
+    
  }
